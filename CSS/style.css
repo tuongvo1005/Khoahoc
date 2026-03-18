@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main, .content {
+    flex: 1;
+}
+.container-header{
+  width: 100%;
+  margin: auto;
+
+}
+.container-fluid{
+  background-color: #88D5F8;
+}
+.dangnhap{
+  width: 130px; height: 40px; background-color:#00BFFF; 
+  border-radius: 5px;
+  list-style: none;
+  box-shadow: 1px 1px 1px #00BFFF;
+}
+.dangnhap>a{
+  line-height: 40px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  padding-left: 20px;
+}
+
+.dangnhap2{
+  width: 130px; height: 40px;  background-color: wheat; 
+  border-radius: 5px;
+  list-style: none;
+  box-shadow: 1px 1px 1px orange;
+}
+.dangnhap2>a{
+  
+  line-height: 40px;
+  text-align: center;
+  text-decoration: none;
+ 
+  font-weight: 700;
+  padding-left: 20px;
+}
+.name-khoc{
+  width: 80%;
+  margin: auto;
+  
+}
+.name-khoc>h6{
+  
+ 
+  font-size: 25px;
+  color: orangered;
+}
+.img{
+  cursor: pointer;
+  width: 100%;
+  height: 120px;
+}
+.img :hover{
+  transition: ease-out 0.5s;
+transform: scale(0.6);
+  box-shadow: 0 0 10px rgb(166, 166, 166);
+  transform: translateX(5px);
+}
+.name-khoc{
+  width: 100%;
+  height: 30px;
+}
+.price{
+  width: 100%;
+  height: 20px;
+  color: red;
+  font-weight: 600;
+}
+footer {
+  background-color: #88D5F8;
+  padding: 40px 0;
+}
+
+.name-khoc5{
+  font-size: 20px;
+  color: black;
+}
+/* Giảm chiều cao footer */
+#colorlib-footer {
+    padding: 30px 0 !important;
+}
+
+/* Giảm khoảng cách giữa các mục */
+#colorlib-footer .footer-col {
+    margin-bottom: 10px;
+}
+
+/* Giảm padding mặc định của bootstrap */
+#colorlib-footer .container {
+    padding-top: 10px !important;
+}
+
+/* Giảm khoảng cách chữ */
+#colorlib-footer ul li {
+    line-height: 1.5;
+}
+
+/* Giảm khoảng cách giữa 4 cột */
+#colorlib-footer .row {
+    margin-bottom: 0 !important;
+}
